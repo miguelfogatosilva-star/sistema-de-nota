@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff3e0;
+  text-align: center;
+  padding: 30px;
+}
+
+.caixa {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 300px;
+  margin: auto;
+}
+
+h2 {
+  color: #ef6c00;
+}
+
+input {
+  display: block;
+  width: 80%;
+  padding: 10px;
+  margin: 10px auto;
+}
+
+button {
+  padding: 10px;
+  width: 80%;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e65100;
+}
+
+#resultado {
+  margin-top: 15px;
+  font-weight: bold;
+}
